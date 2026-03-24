@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">sit708_2_1p</string>
+
+    <string-array name="category_items">
+        <item>Currency</item>
+        <item>Fuel</item>
+        <item>Temperature</item>
+    </string-array>
+
+    <string-array name="currency_unit">
+        <item>USD</item>
+        <item>AUD</item>
+        <item>EUR</item>
+        <item>JPY</item>
+        <item>GBP</item>
+    </string-array>
+
+    <string-array name="fuel_unit">
+        <item>mpg</item>
+        <item>km/L</item>
+        <item>gallon</item>
+        <item>liter</item>
+        <item>nautical mile</item>
+        <item>kilometer</item>
+    </string-array>
+
+    <string-array name="temperature_unit">
+        <item>°F</item>
+        <item>°C</item>
+        <item>K</item>
+    </string-array>
+
+</resources>
